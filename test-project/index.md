@@ -4,7 +4,7 @@
 
 code block test
 
-```typescript
+```ts
 const lorem: number = 1;
 
 export default function Test(): any {

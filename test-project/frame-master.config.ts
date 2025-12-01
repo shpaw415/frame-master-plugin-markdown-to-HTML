@@ -9,6 +9,7 @@ export default {
   plugins: [
     markdownToHTML({
       entrypoints: ["index.md"],
+      theme: "light",
     }),
     servefrombuild({
       buildDir: ".frame-master/build",

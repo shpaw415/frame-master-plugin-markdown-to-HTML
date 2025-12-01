@@ -11,7 +11,8 @@
   },
   "dependencies": {
     "frame-master": "^2.1.0",
-    "frame-master-plugin-serve-from-build": "link:frame-master-plugin-serve-from-build"
+    "frame-master-plugin-serve-from-build": "link:frame-master-plugin-serve-from-build",
+    "markdown-it-docutils": "^0.1.6"
   },
   "scripts": {
     "dev": "NODE_ENV=development bun --hot frame-master dev",
