@@ -1,13 +1,19 @@
 {
   "name": "frame-master-plugin-markdown-to-html",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
   "main": "index.ts",
+  "exports": {
+    ".": "./index.ts",
+    "./features": "./src/features/index.ts",
+    "./types": "./src/types.ts"
+  },
   "peerDependencies": {
     "frame-master": "^2.0.5",
     "typescript": "^5"
   },
   "dependencies": {
+    "@types/hast": "^3.0.4",
     "@wooorm/starry-night": "^3.8.0",
     "rehype-stringify": "^10.0.1",
     "remark-parse": "^11.0.0",

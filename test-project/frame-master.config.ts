@@ -4,12 +4,19 @@ import servefrombuild from "frame-master-plugin-serve-from-build";
 
 export default {
   HTTPServer: {
-    port: 3001,
+    port: 3002,
   },
   plugins: [
     markdownToHTML({
       entrypoints: ["index.md"],
-      theme: "light",
+      syntaxHighlight: { theme: "both" },
+      mermaid: { theme: "default" },
+      // Test dynamic asEntrypoint function
+      asEntrypoint: (filePath) => ({
+        title: `Page: ${filePath.split("/").pop()?.replace(".md", "")}`,
+        head: `<meta name="source" content="${filePath}">`,
+        bodyClass: "markdown-page",
+      }),
     }),
     servefrombuild({
       buildDir: ".frame-master/build",
