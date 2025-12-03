@@ -4,6 +4,7 @@ import remarkParse from "remark-parse";
 import remarkRehype from "remark-rehype";
 import rehypeStringify from "rehype-stringify";
 import type { Root } from "hast";
+import { version, name } from "../package.json";
 
 import type {
   MarkdownToHTMLOptions,
@@ -251,8 +252,8 @@ export default function markdownToHTML(
   };
 
   return {
-    name: "markdownToHTML",
-    version: "0.2.0",
+    name,
+    version,
 
     runtimePlugins: [markdownPlugin],
     build: {
